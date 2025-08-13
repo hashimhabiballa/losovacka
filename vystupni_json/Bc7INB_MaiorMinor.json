@@ -1,0 +1,43 @@
+{
+  "program": "Bc7INB_MaiorMinor",
+  "zkratka": "Bc7INB_MaiorMinor",
+  "okruhy": [
+    {
+      "kod": "7ZBIM",
+      "nazev": "Informatika",
+      "otazky": [
+        "Teorie formálních jazyků a automatů",
+        "Problém, jeho vyčíslitelnost a složitost",
+        "Základy výpočetní techniky",
+        "Datové struktury a jejich aplikace",
+        "Algoritmy",
+        "Architektura operačních systémů, souborové systémy",
+        "Procesy a přidělování paměti procesům",
+        "Základy objektově orientované programování",
+        "Návrh a využití objektově orientovaného přístupu",
+        "Komplexní životní cyklus vývoje software v souladu s agilními principy:",
+        "Dobré praktiky při vývoji software a zajištění kvality",
+        "Databázové modelování",
+        "Principy fungování počítačových sítí",
+        "Bezpečnost IT infrastruktury"
+      ],
+      "popis": "Témata: základy teoretické informatiky, matematika pro informatiky, základy algoritmizace, architektura počítačů a základy operačních systémů, objektově orientované programování, softwarové inženýrství, úvod do databází, počítačové sítě a bezpečnost IT.",
+      "otazky_popis": [
+        "Jaký je rozdíl mezi regulárními a bezkontextovými jazyky?\nMožné oblasti diskuze: vyhledávání a zpracování textu (možnosti konečného automatu a zásobníkového automatu), popis formátu nebo struktury dat (jazykové struktury programovacích jazyků např. čísla, identifikátory, logické a aritmetické výrazy a automaty, které je rozpoznávají).\nJaký je rozdíl mezi konečným automatem a zásobníkovým automatem?\nMožné oblasti diskuze: konečný automat, zásobníkový automat, jejich definice, používané symboly, stavy, přechodové funkce, způsob zápisu automatu, generátor vs. akceptor jazyka.\nTuringův stroj\nMožné oblasti diskuze: popis Turingova stroje, příklady výpočtů TS, Chomského hierarchie, TS vs RAM.",
+        "Problémy a jejich rozhodnutelnost\nMožné oblasti diskuze: vyčíslitelnost problému, rozhodnutelnost, částečná rozhodnutelnost, nerozhodnutelné problémy\nČasová a prostorová složitost\nMožné oblasti diskuze: analýza výkonu algoritmů, určení časové a prostorové složitosti, třídy složitosti.\nŘešení problémů pomocí TS\nMožné oblasti diskuze: deterministické TS a nedeterministické TS, P-NP problém.",
+        "Hardware\nMožné oblasti diskuze: procesory, polovodičové paměti v počítači, paměťová média, počítačová rozhraní, zobrazovací zařízení a tiskárny.\nSoftware\nMožné oblasti diskuze: SW dle účelu (operační systémy, aplikace pro produktivitu, počítačové viry, antiviry), dle licence, dle platformy (různé OS) dle způsobu použití (web, desktop, mobil, cloud).\nReprezentace dat v počítači\nMožné oblasti diskuze: číselné soustavy, kódování, logické obvody.",
+        "Typy a charakteristika datových struktur\nMožné oblasti diskuze: pole, spojové seznamy, tabulky, stromy – přístupy, prohledávání a práce s daty v uvedených strukturách.\nVyužití datových struktur\nMožné oblasti diskuze: využití v operačních systémech, databázích, počítačové grafice apod., vliv datové struktury na složitost algoritmu.\nGrafy a grafové algoritmy\nMožné oblasti diskuze: graf jako matematická struktura, způsoby klasifikace grafů, příklady využití grafů v praktických úlohách.",
+        "Algoritmus a formy zápisu algoritmu\nMožné oblasti diskuze: základní vlastnosti algoritmů; základní strukturální části algoritmů (sekvence, selekce, iterace).\nAlgoritmy třídění a vyhledávání.\nMožné oblasti diskuze: srovnání a charakteristika algoritmů třídění, Bubblesort, Quicksort, Heapsort, Mergesort. Kritéria po zvolená vhodného algoritmu třídění.\nRekurzivní algoritmy\nMožné oblasti diskuze: základní princip rekurze (výhody-nevýhody), příklady použití, datové struktury využívající rekurze.",
+        "Základní typy a charakteristika operačních systémů.\nMožné oblasti diskuze: dělení OS dle organizace jádra, výhody a nevýhody jednotlivých typů z hlediska výkonnosti a údržby systému\nHierarchická struktura operačních systémů.\nMožné oblasti diskuze: generický model vrstevnatého OS, popis funkce jednotlivých vrstev\nSouborové systémy (MS Windows, Linux).\nMožné oblasti diskuze: účel souborového systému a jeho vazba na strukturu vnějších pamětí, základní rysy souborového systému FAT, NTFS, EXT4",
+        "Správa procesů\nMožné oblasti diskuze: definice pojmu proces a jeho vztah k programu, multitasking, multithreading, definice kontextu procesu, možnosti přepínaní procesů,\nStavové modely procesů\nMožné oblasti diskuze: vybraný stavový model, jeho stavy a přechody mezi nimi\nMetody přidělování paměti procesům. Struktura paměťového prostoru procesu.\nMožné oblasti diskuze: fyzický a logický adresní prostor a jejich vzájemný vztah, swapování, metody přidělování prostoru operační paměti a jejich efektivita.",
+        "Základní přínosy objektově orientovaného přístupu\nMožné oblasti diskuze: znovu použitelnost, blízkost chápání reálného světa, stabilita návrhu.\nObjektově orientované paradigma.\nMožné oblasti diskuze: třídně instanční model a jeho využití, manipulace s daty objektu.\nDědičnost a skládání objektů\nMožné oblasti diskuze: jak vytvořit seznam s využitím dědičnosti, jak vytvořit seznam s využitím skládání (delegování) - výhody a nevýhody.",
+        "Zapouzdření objektů\nMožné oblasti diskuze: ochrana před neoprávněných přístupem, správa kódu a jeho modifikace\nSkládání objektů\nMožné oblasti diskuze: vlastnosti kompozice – použití; vlastnosti agregace – použití.\nPolymorfismus (vícetvarost), polymorfní objekt\nMožné oblasti diskuze: rozhraní a polymorfismus, polymorfní seznam – příklad použití.",
+        "Jak má vypadat správná specifikace požadavků?\nMožné oblasti diskuse: funkční a nefunkční požadavky, Use Case a User Story, IEEE 830, FURPS+\nJak můžeme využít UML při vývoji software?\nMožné oblasti diskuse: sekvenční diagram, diagram tříd, diagram komponent, deployment diagram\nJaké architektury znáte? Jaké jsou základní stavební prvky?\nMožné oblasti diskuse: globální architektura a dílčí architektury, komponenty, konektory, rozhraní, adaptér",
+        "Co to jsou CASE nástroje a jak nám pomáhají při vývoji?\nMožné oblasti diskuse: členění nástrojů, příklady použití CASE nástrojů při programování\nNa jaké úrovni máme testovat software?\nMožné oblasti diskuse: unitové, integrační a akceptační testování, test case a test script\nJaké problémy musíte řešit při zajištění kvality webových aplikací?\nMožné oblasti diskuse: automatizované testování, mockování objektů, testování v procesu vývoje SPA aplikací",
+        "Úrovně abstrakce databázového modelování\nMožné oblasti diskuze: konceptuální model, datový model: relační, objektově-relační, objektový. Nástroje pro databázové modelování a jejich funkce.\nOptimalizace návrhu relačních schémat.\nMožné oblasti diskuze: Normalizace, indexování.\nKonzistence databáze\nMožné oblasti diskuze: Integritní omezení, nástroje pro zachování integrity.",
+        "Architektura a technologie počítačových sítí:\nMožné oblasti diskuze: architektura TCP/IP. LAN, WAN, PAN. Ethernet, WiFi.\nProtokoly a služby v rámci TCP/IP\nMožné oblasti diskuze: WWW, elektronická pošta, DNS, přenos souborů, SSH, DHCP, NAT.\nZabezpečení počítačových sítí\nMožné oblasti diskuze: Firewall, detekce a prevence útoků, politiky bezpečnosti, zálohování.",
+        "Základy bezpečné práce s informačními a komunikačními technologiemi\nMožné oblasti diskuze: zabezpečení zařízení, dat, přístupů, nepodvrhnutelnost dat, zranitelnost HW a SW, autentizace, autorizace, auditování.\nZabezpečená komunikace.\nMožné oblasti diskuze: Šifrování dat (např. S/MIME, PGP), bezpečnostní certifikáty, ověření integrity, kryptografické protokoly.\nElektronický podpis\nMožné oblasti diskuze: kvalifikovaný, uznávaný, zaručený, prostý elektronický podpis, fikce podpisu. Kvalifikovaný prostředek (čipová karta, USB token). Časové razítko."
+      ]
+    }
+  ]
+}

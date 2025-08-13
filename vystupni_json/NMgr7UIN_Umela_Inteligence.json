@@ -1,0 +1,97 @@
+{
+  "program": "NMgr7UIN_Umela_Inteligence",
+  "zkratka": "NMgr7UIN_Umela_Inteligence",
+  "okruhy": [
+    {
+      "kod": "7ZNA1",
+      "nazev": "Teoretická informatika",
+      "otazky": [
+        "Problémy a jejich algoritmická rozhodnutelnost a částečná rozhodnutelnost. Turingův stroj jako výpočetní model. Univerzální Turingův stroj. Nerozhodnutelné problémy, problém zastavení. Algoritmická převeditelnost problémů.",
+        "Časová a prostorová složitost algoritmů a Turingova stroje. Funkce a odhady složitosti. Třídy složitosti, zvládnutelné a nezvládnutelné problémy. Složitost nedeterministického Turingova stroje. NP-těžké a NP-úplné problémy. Polynomiální převeditelnost problémů. Příklady NP-úplných problémů.",
+        "Lineární regresní model. Odhad parametrů regresního modelu metodou nejmenších čtverců. Testy hypotéz o parametrech modelu. Posuzování vhodnosti regresního modelu, výběr vhodného regresního modelu. Zobecnění lineárního modelu. Logistická regrese.",
+        "Metody klasifikace (shluková analýza, diskriminační analýza – základní principy, oblast aplikace), metody redukce dimenze úlohy (analýza hlavních komponent – základní principy, oblast aplikace)",
+        "Vysvětlete pojem reprezentace znalostí, její metody a zpracování znalostí v UI. Pravidlové a nepravidlové, hybridní systémy. Sémantické sítě a sémantický web. Formální ontologie a RDF model.",
+        "Navrhněte a popište znalostní systém. RETE algoritmus a systém typu tabule. Strojové učení, Dolování dat, Základní úlohy data miningu.",
+        "Šifrování dat\n- Vysvětlete rozdíl mezi kódováním a šifrováním, uveďte základní rozdělení šifrovacích algoritmů.\n- Vysvětlete pojem hash, vyjmenujte a objasněte základní vlastnosti, které musí splnit hashovací funkce.\n- Porovnejte transpoziční a transkripční (monoalfabetické, polyalfabetické); blokové a proudové šifrovací systémy. Uveďte příklady konkrétních algoritmů a popište je.\n- Vysvětlete a porovnejte symetrické (AES) a asymetrické (Diffie-Hellman, RSA) šifrování, uveďte konkrétní příklady, popis konkrétních algoritmů a jejich výhody a nevýhody.",
+        "Elektronický podpis a digitální certifikáty\n- Popište využití elektronického podpisu při podepisování dokumentů (např. PDF soubory); v e-mailové zprávě a zašifrování e-mailové zprávy (PGP, S/MIME).\n- Vysvětlete koncept hybridního kryptosystému.\n- Objasněte pojem digitální certifikát."
+      ],
+      "popis": "",
+      "otazky_popis": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "kod": "7ZNA2",
+      "nazev": "Aplikovaná informatika",
+      "otazky": [
+        "(%MOSM) Podstata a definice simulace. Věc – systém – model. Fáze simulace. Diskrétní a spojitá číslicová simulace.",
+        "(%MOSM) Simulační jádro. Algoritmizace diskrétních a spojitých simulačních modelů. Procesy a jejich stavy. Kalendář událostí.",
+        "(%MOSM) Programové prostředky pro simulaci. Generování pseudonáhodných čísel. Modely hromadné obsluhy, Kendallova klasifikace.",
+        "(%GVEM) Jaký je význam diferenciální geometrie v geometrickém modelování v počítačové grafice? Popište základní koncepty diferenciální geometrie, jako jsou vyjádření křivky, tečny, normály a Frenetovy vzorce.",
+        "(%GVEM) Vysvětlete koncepty parametrických modelů křivek a ploch. Jaké jsou hlavní rozdíly mezi interpolačním polynomem a spline křivkou? Co znamená parametrické vyjádření křivek a ploch a co je geometrická a parametrická hladkost?",
+        "(%EXSY) Základy teorie fuzzy množin, formalizace vágních pojmů. Fuzzy množinové operace, fuzzy relace. Operace t-normy a operace s-normy.",
+        "(%EXSY) Fuzzy IF-THEN pravidla a princip jejich zpracování. Relační a logicko-jazyková intepretace. Evaluační jazykové výrazy. Defuzzifikace DEE.",
+        "(%EXSY) Doporučovací systém. Navrhněte doporučovací systém s využitím přístupu collaborative filtering, content-based filtering a demonstrujte jak bude doporučovací systém navrhovat uživateli vhodný obsah, můžete také využít některé z těchto pojmů TF-IDF, SVD, user-item matrix, apod.",
+        "(%ANCA) Jaké jsou základní pojmy Boxovy - Jenkinsovy metodologie a jak se používají pro konstrukci modelů časových řad? Jaké jsou hlavní rozdíly mezi lineárními modely stacionárních, nestacionárních a sezónních časových řad?",
+        "(%ANCA) Jaké jsou základní principy a metody pro analýzu trendu v časových řadách? Jak se používají metody klouzavých průměrů a mediánů, exponenciální vyrovnávání a metoda adaptivních vah? Jaké jsou nové přístupy k analýze časových řad, jako jsou modely ARCH a Garch?",
+        "(%CITY) Jaký je význam a uplatnění open data, API a IoT v kontextu chytrých měst? Jaké technologie a metody se používají pro strojové čtení dat. Jak tato data využít k vytváření počítačových modelů a simulovat vybrané aspekty chytrých měst? Jaké jsou hlavní výzvy a možnosti při integraci těchto technologií do infrastruktury chytrých měst?",
+        "(%PRTS) Význam týmové spolupráce a projektového řízení v aplikované informatice.\nJaký je význam týmové spolupráce a projektového řízení v kontextu aplikované informatiky a jak se liší od individuálního přístupu k práci?"
+      ],
+      "popis": "",
+      "otazky_popis": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Jak mohou tyto koncepty přispět k efektivnímu vývoji a implementaci softwarových projektů v moderním prostředí?\n\n"
+      ]
+    },
+    {
+      "kod": "7ZNAU",
+      "nazev": "Umělá inteligence",
+      "otazky": [
+        "(%BIOM) Evoluční algoritmy a neuronové sítě \nEvoluční algoritmy: základní pojmy (genotyp, fenotyp, fitness – kvalita jedince, křížení, mutace). Vysvětlete princip řešení úloh evolučními algoritmy na vybrané technologií: genetické algoritmy, diferenciální evoluce, genetické programování nebo PSO.",
+        "(%BIOM) Evoluční algoritmy a neuronové sítě\nNeuronové sítě: základní pojmy, topologie neuronových sítí. Vysvětlete princip adaptačních algoritmů (trénovací množina, učení s učitelem, učení bez učitele) na vybraném modelu neuronové sítě: vícevrstvá neuronová síť s adaptačním algoritmem backpropagation, Kohonenovy samoorganizační mapy nebo použití evolučních technik při adaptaci neuronové sítě.",
+        "(%UIAL) Inteligentní systémy\nInteligentní systémy, struktura inteligentního systému, inteligentní systémy v rámci umělé inteligence a umělého života.",
+        "(%UIAL) Inteligentní systémy\nAgenty a jejich architektury, inteligentní agent, multiagentové systémy.",
+        "(%BIOM) Heuristické algoritmy a optimalizace\nGlobální extrém, formulace problému globální optimalizace. Spojité a diskrétní problémy, vázaný extrém. Heuristické hledání globálního extrému. Evoluční algoritmy. Konvergence stochastických algoritmů.",
+        "(%BIOM) Heuristické algoritmy a optimalizace\nAdaptivní varianty algoritmu diferenciální evoluce. Hejnové a migrační algoritmy (např. SOMA). Testování a porovnání algoritmů. Diskrétní optimalizační problémy, problém obchodního cestujícího.",
+        "(%APAI) Jaký je význam a uplatnění hardwaru se specifickou podporou pro umělou inteligenci? Popište rozdíly mezi SoC a SoM systémy a jejich uplatnění v praxi. Jaký hardware se používá pro Deep Learning, rozpoznávání řeči, rozpoznávání obrazu, vizualizace scén a překlady jazyka?",
+        "(%APAI) Co je to FPGA a jaké jazyky se používají pro programování těchto hradlových polí? Jaké jsou integrované obvody pro konkrétní specifikaci (ASIC) a jak se používají v praxi? Jaký hardware se používá pro hluboké neuronové sítě a jaké jsou superpočítače pro řešení úloh učení strojů a umělé inteligence?",
+        "(%DZDB) Popište základní proces dobývání znalostí z databází a vysvětlete, jak se používá metodologie CRISP-DM. Jaké jsou hlavní metody dobývání znalostí z databází a jak se používají asociační pravidla a metoda GUHA?",
+        "(%DZDB) Jak se konstruuje báze znalostí a rozhodovací stromy z dat? Jaké jsou logické a teoretické aspekty dobývání znalostí z dat? Jaké jsou aktuální trendy a jak se používají softwarové systémy, jako např. LISp-Miner?",
+        "(%GAZR) Popište základní principy zpracování obrazu: rastrového obrazu a diskretizační chyby, digitálního zoomu a bezkontextového zpracování obrazu. Jaké jsou strategie pro volbu konstantního prahu a jak se používají kontextové metody?",
+        "(%GAZR) Jaké jsou základní kompresní metody pro rastrovou grafiku a multimedia a jaké formáty se běžně používají? Popište metody rozpoznávání obrazu, včetně charakteristik tvaru v digitálním obrazu a metod rozpoznávání objektů. Jaký hardware se používá pro rastrovou grafiku?"
+      ],
+      "popis": "",
+      "otazky_popis": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "Velký důraz je kladen na mezipředmětové vztahy a praktické využití znalostí. Student musí prokázat znalosti principů jednotlivých problémových okruhů a uplatnitelnost svých znalostí v praxi."
+      ]
+    }
+  ]
+}

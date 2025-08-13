@@ -1,0 +1,95 @@
+{
+  "program": "Bc7INB_Informatika_completus",
+  "zkratka": "INB",
+  "okruhy": [
+    {
+      "kod": "7ZBI1",
+      "nazev": "Teoretická informatika a matematika",
+      "otazky": [
+        "Teorie formálních jazyků a automatů – konečné automaty a regulární jazyky, bezkontextové gramatiky a jazyky, zásobníkové automaty, Chomského hierarchie.",
+        "Vyčíslitelnost a složitost – problémy a jejich rozhodnutelnost, částečná rozhodnutelnost, nerozhodnutelné problémy, výpočetní modely (Turingův stroj – TS, RAM), deterministické TS a nedeterministické TS, časová a prostorová složitost, P-NP problém.",
+        "Průběh funkce (definiční obor, obor hodnot, extrémy, monotónnost, inflexní body, asymptoty).",
+        "Kombinatorika (princip součtu a součinu, princip inkluze a exkluze, permutace, variace, kombinace). Binomická čísla.",
+        "Základy teorie grafů (reprezentace, klasifikace, typy grafů, skóre grafů). Podgrafy.",
+        "Výroková logika – syntaxe, sémantika, normální formy, splnitelnost a platnost. Dedukce.",
+        "Predikátová logika – syntaxe, sémantika, splnitelnost, platnost. Dedukce.",
+        "Syntaktická analýza bezkontextových jazyků – LL a LR gramatiky a jazyky. Metoda rozkladových tabulek. FIRST a FOLLOW množiny. Vlastnosti LL a LR jazyků."
+      ],
+      "popis": "Základy teoretické informatiky, Matematika pro informatiky, Matematická analýza, Lineární algebra, Logika pro informatiky, Gramatiky a jazyky.",
+      "otazky_popis": [
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        "",
+        ""
+      ]
+    },
+    {
+      "kod": "7ZBI2",
+      "nazev": "Programování, operační systémy a vývoj software",
+      "otazky": [
+        "Datové struktury a jejich aplikace",
+        "Síťový model TCP/IP, síťová architektura, aplikační a transportní vrstva",
+        "Základy objektově orientované programování",
+        "Návrh a využití objektově orientovaného přístupu",
+        "Architektura operačních systémů",
+        "Algoritmy",
+        "Základní návrh sítě, síťová vrstva a vrstva síťového rozhraní modelu TCP/IP",
+        "Komplexní životní cyklus vývoje software v souladu s agilními principy:",
+        "Dobré praktiky při vývoji software a zajištění kvality"
+      ],
+      "popis": "Základy algoritmizace, Algoritmy a datové struktury, Architektura počítačů, Počítačové sítě, Operační systémy, Objektově orientované programování, Softwarové inženýrství.",
+      "otazky_popis": [
+        "Typy a charakteristika datových struktur (pole, spojové seznamy, tabulky, stromy). Prohledávání a práce s daty v datových strukturách.\nVyužití datových struktur v operačních systémech, databázích, grafice apod.\nImplementace datových struktur objektově orientovaným přístupem.\nImplementace datových struktur v knihovnách objektově orientovaných tříd.\nPraktický příklad vlastního využití vybrané datové struktury.",
+        "Základní požadavky na síťovou architekturu\nPojmenujte a vysvětlete základní požadavky na síťovou architekturu a důležité parametry, které se vyhodnocují při využívání sítí.\nSíťový model TCP/IP, jeho vrstvy\nPopište síťový model TCP/IP, jeho vrstvy, komunikaci mezi vrstvami, princip zapouzdřování, porovnejte tento model s referenčním modelem ISO/OSI a popište výhody a nevýhody.\nNejpoužívanější protokoly pro jednotlivé vrstvy ISO/OSI modelu\nUveďte příklady konkrétních nejpoužívanějších protokolů pro jednotlivé vrstvy a popište jejich základní funkcionalitu (např. HTTP, SSH, DHCP).\nProtokol DNS\nVysvětlete fungování protokolu DNS, smysl záznamů RR a koncept bezpečnosti DNS protokolu.\nPrincip fungování elektronické pošty\nPopište princip fungování elektronické pošty – hlavně protokoly SMTP, POP3 a formát e-mailových zpráv (MIME, S/MIME).\nTransportní vrstva\nPorovnejte fungování protokolů (spolehlivost, potvrzování přijatých paketů apod.) na transportní vrstvě a popište je.",
+        "Základní přínosy objektově orientovaného přístupu\nznovu použitelnost (uplatnění), blízkost chápání reálného světa, stabilita návrhu\nObjektově orientované paradigma.\ntřídně instanční model a jeho využití, členové tříd a jejich použitelnost, komunikace mezi objekty, vztahy mezi objekty\nDědičnost a skládání objektů\njak vytvořit seznam s využitím dědičnosti; jak vytvořit seznam s využitím skládání (delegování) – výhody, nevýhody (využití ArrayList nebo LinkList)",
+        "UML a jeho diagramy\nCo a k čemu je UML, typy diagramů, diagram tříd, struktura třídy, relace mezi třídami, sekvenční diagram\nSkládání objektů\nmotivace, vlastnosti kompozice – praktické příklady použití; vlastnosti agregace – praktické příklady použití.\nPolymorfismus (vícetvarost), polymorfní objekt\nrozhraní a polymorfismus, motivace, praktický příklad využití.",
+        "Základní typy a charakteristika operačních systémů.\ndělení OS dle organizace jádra, výhody a nevýhody jednotlivých typů z hlediska výkonnosti a údržby systému\nHierarchická struktura operačních systémů.\ngenerický model vrstevnatého OS, popis funkce jednotlivých vrstev\nSpráva procesů (multitasking, multithreading).\ndefinice pojmu proces a jeho vztah k programu,\ndefinice kontextu procesu, možnosti přepínaní procesů,\nstavové modely procesů\nMetody přidělování paměti procesům. Struktura paměťového prostoru procesu.\nfyzický a logický adresní prostor a jejich vzájemný vztah, swapování,\nmetody přidělování prostoru operační paměti a jejich efektivita.\nSouborové systémy (MS Windows, Linux).\núčel souborového systému a jeho vazba na strukturu vnějších pamětí,\nzákladní rysy souborového systému FAT, NTFS, EXT4",
+        "Algoritmus a formy jeho zápisu\nCharakteristika základních vlastností algoritmů; základní funkční části algoritmů (sekvence, selekce, iterace).\nSrovnání a charakteristika algoritmů třídění a vyhledávání.\nNa praktických příkladech uveďte jejich nejvhodnější využití.\nRekurzivní algoritmy\nzákladní princip, příklady použití; datové struktury, které využívají rekurzi.",
+        "Dostali jste za úkol navrhnout malou LAN se 6 počítači a připojit je k internetu.\nNavrhněte vhodný IPv4 adresní plán s co nejmenším plýtváním IPv4 adres, jak se liší IPv4 a IPv6 adresace?\nPopište protokol IPv4 a porovnejte ho s protokolem IPv6.\nPopište strukturu IPv4 a IPv6 paketu a jejich odlišnosti, popište rozdíly mezi fungováním IPv4 a IPv6 protokolu na LAN, vysvětlete princip fragmentace IP paketů a dual stacku.\nJaký linkový protokol použijete na vaší LAN?\nPorovnejte dostupné možnosti a popište je (minimálně Ethernet, WLAN – IEEE 802.11 na linkové vrstvě).\nJaký typ přenosového média/přenosových médií použijete na fyzické vrstvě?\nPorovnejte dostupné možnosti (kroucená dvojlinka, WLAN – IEEE 802.11 na fyzické vrstvě, optické kabely apod.)\nJak vyřešíte základní zabezpečení a dostupnost vaší sítě?\nPopište technologie jako NAT, firewall, směrovač, přepínač apod.",
+        "Jak má vypadat správná specifikace požadavků?\nMožné oblasti diskuse: funkční a nefunkční požadavky, Use Case a User Story, IEEE 830, FURPS+\nJak můžeme využít UML při vývoji software?\nMožné oblasti diskuse: sekvenční diagram, diagram tříd, diagram komponent, deployment diagram\nJaké architektury znáte? Jaké jsou základní stavební prvky?\nMožné oblasti diskuse: globální architektura a dílčí architektury, komponenty, konektory, rozhraní, adaptér",
+        "Co to jsou CASE nástroje a jak nám pomáhají při vývoji?\nMožné oblasti diskuse: členění nástrojů, příklady použití CASE nástrojů při programování\nNa jaké úrovni máme testovat software?\nMožné oblasti diskuse: unitové, integrační a akceptační testování, test case a test script\nJaké problémy musíte řešit při zajištění kvality webových aplikací?\nMožné oblasti diskuse: mockování objektů, selenium, headless testování, testování SPA aplikací\nZabezpečení webových aplikací\nZpůsoby realizace přihlašování/odhlašování uživatele; způsoby ukládání citlivých údajů uživatele"
+      ]
+    },
+    {
+      "kod": "7ZBI3",
+      "nazev": "Informační systémy a aplikovaná informatika",
+      "otazky": [
+        "Databázové modelování",
+        "Získávání informací z databází",
+        "Data a práce s nimi, základní a výběrový soubor. Popisná statistika (rozdělení četností, charakteristiky polohy a variability).",
+        "Metody testování statistických hypotéz, hladina významnosti, chyba I. a II. typu.",
+        "Základy analýzy rozptylu (rozklad součtu čtverců, jednoduché třídění a mnohonásobná porovnání). Vztah dvou veličin (regrese a korelace).",
+        "Neparametrické metody: kontingenční tabulky, test nezávislosti, znaménkový test, Wilcoxonův dvouvýběrový test, Kruskalův-Walisův test.",
+        "Informace a její kódování.",
+        "Komprese a identifikátory.",
+        "Fuzzy logika: základní pojmy fuzzy logiky (fuzzy množiny, jazykové proměnné, operace s fuzzy množinami, fuzzy pravidla, Mamdaniho metoda, defuzzifikace).",
+        "Přírodou inspirované metody strojového učení. Vysvětlete vybranou technologii a ukažte její použití při řešení problémů:",
+        "Rasterizační algoritmy",
+        "Zpracování rastrového obrazu",
+        "Vektorová grafika",
+        "Bezpečnost IT infrastruktury"
+      ],
+      "popis": "Úvod do databází, Modelování datových struktur, Databázové systémy, Statistika, Teorie pravděpodobnosti, Analýza dat, Softcomputing, Umělá inteligence, Kódování a komprese dat, Počítačová grafika, Bezpečnost IT.",
+      "otazky_popis": [
+        "Úrovně abstrakce při databázovém modelování\nMožné oblasti diskuze: konceptuální model, datový model: relační, objektově-relační, objektový, modelování datových struktur pomocí s použitím faktů.\nPoužívané nástroje\npro databázové modelování, optimalizaci návrhu relačních schémat, generování schématu databáze.\ntransformace konceptuálních modelu\nna relační, objektově relační.\nPoužívané jazyky\npro definování struktury databáze, pro definici integritních omezení, pro objekty databáze.\nKonzistence databáze\nIntegritní omezení, nástroje pro zachování integrity, nástroje pro zachování konzistence (optimalizace návrhu, transakční zpracování), databázové triggery",
+        "Databázové jazyky relačních a objektově relačních databází\nJazyky pro manipulaci s daty v relačním a objektově relačním modelu\nJazyky pro dotazování v relačním a objektově relačním modelu, dotazy založené na projekci, selekci, spojení, vnější spojení, souhrnné dotazy, skupinové dotazy, agregace v dotazech, množinové dotazy, kvantifikace\nVyhodnocování dotazů, optimalizace\nSyntaxe a sémantika dotazu, optimalizace založená na rozpoznání společné části dotazu, vyhodnocovací strom.",
+        "",
+        "",
+        "",
+        "",
+        "Informace a správa\nVysvětlete pojmy informace, správa, entropie, redundance, kód, prefixový kód, blokový kód.\nSmysl a využití nejkratších kódů\nPorovnejte Huffmanovo kódování, Shannon-Fanovo kódování s bezpečnostními kódy (lineární kódy, Hammingovy kódy).\nHammingova vzdálenost\nDemonstrujte Hammingovu vzdálenost a minimální vzdálenost kódu v souvislosti se schopností určitého kódu objevovat a opravovat chyby.\nPerfektní kód\nVysvětlete pojem perfektní kód a informační poměr kódu.\nLineární kódy\nPopište lineární kódy, smysl a příklady jejich využití – generující matice, kontrolní matice, syndrom, systematický kód, vlastnosti kódů.\nHammingové kódy\nVysvětlete výhody a smysl použití Hammingových kódů oproti ostatním lineárním kódům.",
+        "Bezztrátova a ztrátova komprese\nPorovnejte a vysvětlete bezztrátovou a ztrátovou kompresi, definujte a na příkladech použijte pojmy – kompresní poměr a kompresní faktor.\nKompresní algoritmy\nK jednotlivým kategoriím bezztrátové/ztrátové komprese uveďte příklady kompresních algoritmů (LZW, PCX, RLE, Huffmanovo kódování, aritmetická komprese, JPEG), popište je, zhodnoťte jejich vlastnosti a navzájem je porovnejte.\nIdentifikátory\nVysvětlete smysl identifikátorů a demonstrujte jejich využití na konkrétních příkladech (číslo kreditní karty, ISBN, IBAN apod.).",
+        "",
+        "Evoluční algoritmy: základní pojmy (genotyp, fenotyp, fitness - kvalita jedince, křížení, mutace), princip řešení úloh evolučními algoritmy.\nNeuronové sítě: základní pojmy (formální neuron, vnitřní potenciál, bias, přenosové funkce), topologie neuronových sítí principy adaptačních algoritmů (trénovací množina, učení s učitelem, učení bez učitele).",
+        "Pojem pixel, voxel\nVysvětlete způsoby vykreslování úsečky, s ohledem na efektivitu (rychlost, složitost) algoritmu – DDA, Bresenham\nVyplňovací algoritmy – Scanline, Inversefill\nOřezávací algoritmy – Cohen-Sutherland",
+        "Rozdíl mezi rastrovou a vektorovou grafikou\nDiskretizační chyba a její projevy v rastrovém obraze\nBezkontextové zpracování obrazu (převod do šedo tónové škály, Kontrast, Saturace…)\nKontextové zpracování obrazu (Vyhlazení, Detekce hran) - konvoluční jádro, jeho velikost a vliv na zpracování okrajů obrazu\nBezztrátová vs. ztrátová komprese rastrového obrazu",
+        "Rozdíl mezi rastrovou a vektorovou grafikou\nParametrické modely - Bézierova křivka\nKoncept použití parametrických křivek v počítačové grafice – parametrické modelování, animace, lineární interpolace, kvadratická a kubická interpolace\nTuhé transformace – použití maticového počtu v tuhých transformacích, zobrazovací řetězec\nViditelnost a osvětlovací modely v prostředí 3D",
+        "Základy bezpečné práce s informačními a komunikačními technologiemi\nMožné oblasti diskuse: Zabezpečení zařízení, dat, přístupů, princip AAA, nepodvrhnutelnost dat, vypořádání se se zranitelnostmi HW a SW.\nZabezpečená komunikace.\nMožné oblasti diskuse: Symetrická a asymetrická kryptografie, hybridní kryptosystém, TLS, S/MIME, PGP, PKI.\nZabezpečení síťové infrastruktury.\nMožné oblasti diskuse: Firewall, IDS/IPS, SNMP, NetFlow, SIEM, sniffing,"
+      ]
+    }
+  ]
+}
