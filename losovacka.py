@@ -5,7 +5,7 @@ import random
 from datetime import datetime
 from PyQt6.QtWidgets import (
     QApplication, QMainWindow, QWidget, QVBoxLayout, QHBoxLayout,
-    QLabel, QPushButton, QMessageBox, QSizePolicy, QCheckBox,
+    QLabel, QPushButton, QMessageBox, QSizePolicy, QCheckBox, QGridLayout,
     QScrollArea
 )
 from PyQt6.QtGui import QFont
@@ -47,7 +47,7 @@ class QuestionDrawApp(QMainWindow):
     def __init__(self):
         super().__init__()
         self.setWindowTitle("Losování státnicových otázek")
-        self.setGeometry(50, 50, 950, 750)
+        self.setGeometry(0, 0, 1200, 750)
         self.setFont(QFont("Arial", 12))
         self.programy = load_programy()
         self.selected_program = None
@@ -85,16 +85,25 @@ class QuestionDrawApp(QMainWindow):
         #lbl.setFont(QFont("Arial", 12, QFont.Weight.Bold))
         #controls_layout.addWidget(lbl)
 
-        self.program_buttons_layout = QVBoxLayout()
+        # Původní QVBoxLayout nahradíme QGridLayout
+        self.program_buttons_layout = QGridLayout()
+        self.program_buttons_layout.setAlignment(Qt.AlignmentFlag.AlignTop)
         self.program_buttons = {}
-        for prog_name in self.programy.keys():
+
+        # Přidáme tlačítka do gridu se 2 sloupci
+        for i, prog_name in enumerate(self.programy.keys()):
             btn = QPushButton(prog_name)
             btn.setFont(QFont("Arial", 14, QFont.Weight.Bold))
             btn.setStyleSheet("padding: 6px; margin-bottom: 6px;")
             btn.clicked.connect(lambda _, p=prog_name: self.select_program(p))
-            self.program_buttons_layout.addWidget(btn)
+            row = i // 2  # index řádku
+            col = i % 2  # index sloupce (0 nebo 1)
+            self.program_buttons_layout.addWidget(btn, row, col)
             self.program_buttons[prog_name] = btn
+
         controls_layout.addLayout(self.program_buttons_layout)
+
+
 
         # Horizontální layout pro checkboxy
         checkbox_layout = QHBoxLayout()
@@ -277,7 +286,7 @@ class QuestionDrawApp(QMainWindow):
             cislo_label = QLabel(str(cislo))
             cislo_label.setFont(QFont("Arial", 32, QFont.Weight.Bold))
             cislo_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            cislo_label.setFixedSize(80, 80)
+            cislo_label.setFixedSize(100, 100)
             cislo_label.setStyleSheet("""
                 background-color: #e0e7ff;
                 border: 3px solid #003399;
@@ -286,7 +295,7 @@ class QuestionDrawApp(QMainWindow):
             """)
 
             text_label = QLabel(f"<b>{kod} – {okruh['nazev']}</b>: {otazky[idx]}")
-            text_label.setFont(QFont("Arial", 15))
+            text_label.setFont(QFont("Arial", 13))
             text_label.setWordWrap(True)
             text_label.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
 
@@ -294,7 +303,7 @@ class QuestionDrawApp(QMainWindow):
             row.addWidget(text_label)
 
             btn = QPushButton("Přelosovat")
-            btn.setFont(QFont("Arial", 15, QFont.Weight.Bold))
+            btn.setFont(QFont("Arial", 13, QFont.Weight.Bold))
             btn.setStyleSheet("padding: 10px;")
             # Abychom k pozdějšímu re‐připojení věděli, kde jsou labely, uložíme je do vlastností buttonu:
             btn.setProperty("text_label", text_label)
@@ -340,7 +349,7 @@ class QuestionDrawApp(QMainWindow):
             cislo_label = QLabel("–")
             cislo_label.setFont(QFont("Arial", 32, QFont.Weight.Bold))
             cislo_label.setAlignment(Qt.AlignmentFlag.AlignCenter)
-            cislo_label.setFixedSize(80, 80)
+            cislo_label.setFixedSize(100, 100)
             cislo_label.setStyleSheet("""
                 background-color: #e0e7ff;
                 border: 3px solid #003399;
@@ -349,7 +358,7 @@ class QuestionDrawApp(QMainWindow):
             """)
 
             text_label = QLabel(f"<b>{kod} – {okruh['nazev']}</b>: –")
-            text_label.setFont(QFont("Arial", 15))
+            text_label.setFont(QFont("Arial", 13))
             text_label.setWordWrap(True)
             text_label.setSizePolicy(QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Preferred)
 
@@ -357,7 +366,7 @@ class QuestionDrawApp(QMainWindow):
             row.addWidget(text_label)
 
             btn = QPushButton("Přelosovat")
-            btn.setFont(QFont("Arial", 15, QFont.Weight.Bold))
+            btn.setFont(QFont("Arial", 13, QFont.Weight.Bold))
             btn.setStyleSheet("padding: 10px;")
             btn.setEnabled(False)  # Deaktivujeme během globálního rollingu
             row.addWidget(btn)

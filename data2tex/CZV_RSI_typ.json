@@ -1,0 +1,42 @@
+{
+  "program": "CZV_RSI_rozsireni_o_typ_skoly",
+  "zkratka": "CZV_RSI_ZS_SS",
+  "okruhy": [
+    {
+      "kod": "A",
+      "nazev": "Odborná část",
+      "otazky": [
+        "Vysvětlete pojem algoritmizace. Jaké jsou jeho způsoby zápisu a vysvětlete jejich konstrukce? Vysvětlete na příkladě.",
+        "Porovnejte různé typy programovacích jazyků podle jejich paradigmatu (procedurální, objektově orientované, funkcionální, logické). Uveďte příklady a jejich vhodné použití.",
+        "Jaké typy senzorů se využívají u robotů a robotických stavebnic, a jak ovlivňují jejich schopnosti? Srovnejte způsoby programování robotů a vysvětlete jejich využití v praxi.",
+        "Základní charakteristika programovacího jazyka Python. Proměnné a datové typy. Funkce a kolekce v jazyku Python.",
+        "Charakteristika základních vlastností objektově orientovaného programování. Třída a objekt. Atributy a metody třídy. Abstraktní třída.",
+        "Vztahy mezi třídami a objekty. Dědičnost, kompozice. UML diagramy.",
+        "Vysvětlení konceptů rastrové a vektorové grafiky. Uvést příklady zařízení pro rastrovou a vektorovou grafiky. Zařadit vývoj počítačové grafiky do kontextu vývoje HW a SW.",
+        "Barvy v počítačové grafice: aditivní a subtraktivní mechanismy míchání barev, chromatický diagram, Maxwellův trojúhelník, základné barevné modely.",
+        "Cíle a metody výuky informatiky a digitální gramotnosti na ZŠ a SŠ. Obsah a zaměření RVP v oblasti informatiky a digitální gramotnosti na ZŠ a SŠ.",
+        "Odborná učebna pro výuku informatiky. Výhody a nevýhody BYOD.",
+        "Projekt, projektové vyučování, cíle, druhy projektů, rozdělení, organizační formy, hodnocení projektů. Využití ICT při projektovém vyučování.",
+        "Co je to ER modelování, vysvětli jeho základní komponenty, demonstruj jednoduchý model."
+      ]
+    },
+    {
+      "kod": "B",
+      "nazev": "Didakticko-odborná část",
+      "otazky": [
+        "Jak byste učili algoritmické myšlení na základní a střední škole? Jaké metody a nástroje byste využili pro práci s žáky ZŠ a jaké přístupy byste volili pro žáky SŠ?",
+        "Jaké výhody a nevýhody mají textové a blokové programování ve výuce informatiky na ZŠ a SŠ? Jak byste žákům přiblížili přechod z blokového programování na textové a jaké nástroje byste použili?",
+        "Jak byste zařadili roboty a robotické stavebnice do výuky informatiky na ZŠ a SŠ? Jaké výhody mají konkrétní robotické platformy při rozvoji informatického myšlení u různých věkových skupin?",
+        "Charakteristika cílů výuky algoritmizace a programování na ZŠ a SŠ. Vhodné typy programovacích jazyků a nástrojů, úloh a příkladů pro výuku programování a algoritmizace na ZŠ a SŠ.",
+        "Vhodné typy úloh a metod pro výuku objektově orientovaného programování na ZŠ a SŠ.",
+        "Praktické příklady moderních metod výuky algoritmizace, programování a zpracování informací.",
+        "Moderní trendy ve výuce informatiky na ZŠ a SŠ. Kooperativní učení, projektová výuka.",
+        "Charakteristika didaktických testů, vhodné ICT nástroje pro tvorbu a realizaci didaktických testů.",
+        "Diskretizační chyba a její projevy a způsob eliminace v počítačové grafice: vybrat a popsat alespoň jeden případ z oblasti rastrové a jeden případ z oblasti vektorové grafiky.",
+        "Realizace projektového vyučování, zadání projektů, mezipředmětové vztahy. Zkušenosti s projektovým vyučováním na škole.",
+        "Navrhni způsob, jakým do výuky na 2. stupni ZŠ a na SŠ zařadit databáze. Definuj, co je z hlediska výuky tohoto tématu klíčové, navrhni metody, jak to odučit a jak ověřit dovednosti žáků v této oblasti. Popiš také technické prostředky, které pro výuku využiješ."
+      ]
+    }
+  ]
+}
+

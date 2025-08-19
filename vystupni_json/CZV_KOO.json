@@ -1,0 +1,31 @@
+{
+  "program": "CZV_KOO_Koordinace_v_oblasti_ICT",
+  "zkratka": "CZV_KOO",
+  "okruhy": [
+    {
+      "kod": "KOO1",
+      "nazev": "Koordinace v oblasti ICT",
+      "otazky": [
+        "Jaké jsou klíčové aspekty efektivního vedení lidí při zavádění digitálních technologií ve školním prostředí?",
+        "Jaké strategie byste použili pro zapojení učitelů do procesu integrace ICT ve výuce?",
+        "Jak může vedení lidí ovlivnit kompetence žáků ve vztahu k digitálním technologiím?",
+        "Jaké jsou hlavní rozdíly mezi andragogikou a pedagogikou v kontextu ICT?",
+        "Jaké metody seberozvoje a sebereflexe považujete za nejúčinnější pro pedagogické pracovníky?",
+        "Vysvětlete význam mentoringu a koučinku, a objasněte jeho přínosy pro učitele.",
+        "Jaké jsou hlavní fáze projektového managementu ve školním prostředí?",
+        "Diskutujte o významu ergonomie a bezpečnosti v prostředí učeben při používání ICT.",
+        "Jak lze efektivně implementovat nástroje AI do vzdělávacího procesu?",
+        "Popište proces zavedení a správy informačních systémů ve školách.",
+        "Jaký je význam kyberbezpečnosti v kontextu školního prostředí?",
+        "Jaké jsou trendy a výzvy při používání cloudových technologií ve vzdělávání?",
+        "Jak může škola vyhodnotit a zlepšit svůj ICT plán?",
+        "Jaké jsou etické aspekty používání ICT v školním prostředí?",
+        "Jak byste řešili problém s nedostatečnou ICT infrastrukturou ve škole?",
+        "Jaké kroky byste podnikli pro zlepšení ochrany dat žáků a učitelů?",
+        "Jaké jsou hlavní výhody a nevýhody distančního vzdělávání pro školy?",
+        "Jak může škola spolupracovat s externími dodavateli ICT služeb?"
+      ]
+    }
+  ]
+}
+
